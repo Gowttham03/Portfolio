@@ -119,7 +119,7 @@ if (typeof ScrollReveal !== 'undefined') {
 
 if (typeof Typed !== 'undefined') {
     new Typed('.multiple-text', {
-        strings: ['Data Analyst', 'Business Analyst'],
+        strings: ['Data Analyst', 'Data Scientist'],
         typeSpeed: 100,
         backSpeed: 100,
         backDelay: 1000,
